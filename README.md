@@ -1,0 +1,2 @@
+# Dynamic-Programming-for-Optimal-Gambling-Strategy-Coin-Toss-Problem-
+A gambler starts with $2 and must reach a target of $5 within exactly 3 coin tosses. Each toss has a probability of 0.4 for heads (win) and 0.6 for tails (lose). Before each toss, the gambler chooses how much to bet from their current holdings. The objective is to find the betting strategy that maximizes the probability of reaching the target.
